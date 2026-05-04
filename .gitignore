@@ -1,0 +1,26 @@
+# Data files (download from Kaggle - see README)
+data/*.csv
+data/*.zip
+
+# SQLite DB (regenerated from load script)
+*.db
+*.sqlite
+*.sqlite3
+
+# Power BI temp / cache
+*.pbix.tmp
+*~$*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
